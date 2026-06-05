@@ -1,0 +1,32 @@
+{
+  "header_name": "Unpack_auto.h",
+  "source_name": "Unpack_auto.c",
+  "header_guard": "_UNPACK_AUTO_H_",
+  "hex_macro": "HEX2DEC",
+  "frames": [
+    {
+      "name": "DoorLamp",
+      "id_define": "DOORLAMP_ID",
+      "id_value": 100,
+      "outputs": [
+        {
+          "var": "pre_DoorLamp_data",
+          "start_byte": 0,
+          "bytes": 4
+        }
+      ]
+    },
+    {
+      "name": "TurnLeftSignalLamp",
+      "id_define": "TURNLEFTSIGNALLAMP_ID",
+      "id_value": 101,
+      "outputs": [
+        {
+          "var": "pre_TurnLeftSignalLamp_data",
+          "start_byte": 0,
+          "bytes": 4
+        }
+      ]
+    }
+  ]
+}

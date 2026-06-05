@@ -1,0 +1,102 @@
+{
+  "header_name": "Unpack_auto.h",
+  "source_name": "Unpack_auto.c",
+  "header_guard": "_UNPACK_AUTO_H_",
+  "hex_macro": "HEX2DEC",
+  "frames": [
+    {
+      "name": "DoorLamp",
+      "id_define": "DOORLAMP_ID",
+      "id_value": 100,
+      "outputs": [
+        {
+          "var": "pre_DoorLamp_data",
+          "start_byte": 0,
+          "bytes": 4
+        }
+      ]
+    },
+    {
+      "name": "TurnLeftSignalLamp",
+      "id_define": "TURNLEFTSIGNALLAMP_ID",
+      "id_value": 101,
+      "outputs": [
+        {
+          "var": "pre_TurnLeftSignalLamp_data",
+          "start_byte": 0,
+          "bytes": 4
+        }
+      ]
+    },
+    {
+      "name": "HeadFogLamp",
+      "id_define": "HEADFOGLAMP_ID",
+      "id_value": 102,
+      "outputs": [
+        {
+          "var": "pre_HeadLamp_data",
+          "start_byte": 0,
+          "bytes": 4
+        },
+        {
+          "var": "pre_FogLamp_data",
+          "start_byte": 4,
+          "bytes": 4
+        }
+      ]
+    },
+    {
+      "name": "SeatBelt",
+      "id_define": "SEATBELT_ID",
+      "id_value": 103,
+      "outputs": [
+        {
+          "var": "pre_SeatBelt_data",
+          "start_byte": 0,
+          "bytes": 4
+        }
+      ]
+    },
+    {
+      "name": "SideMirrorHeater",
+      "id_define": "SIDEMIRRORHEATER_ID",
+      "id_value": 104,
+      "outputs": [
+        {
+          "var": "pre_SideMirrorHeater_data",
+          "start_byte": 0,
+          "bytes": 4
+        }
+      ]
+    },
+    {
+      "name": "VehicleSpeedEngineRpm",
+      "id_define": "VEHICLESPEEDENGINERPM_ID",
+      "id_value": 105,
+      "outputs": [
+        {
+          "var": "pre_VehicleSpeed_data",
+          "start_byte": 0,
+          "bytes": 4
+        },
+        {
+          "var": "pre_EngineRpm_data",
+          "start_byte": 4,
+          "bytes": 4
+        }
+      ]
+    },
+    {
+      "name": "TurnRightSignalLamp",
+      "id_define": "TURNRIGHTSIGNALLAMP_ID",
+      "id_value": 106,
+      "outputs": [
+        {
+          "var": "pre_TurnRightSignalLamp_data",
+          "start_byte": 0,
+          "bytes": 4
+        }
+      ]
+    }
+  ]
+}

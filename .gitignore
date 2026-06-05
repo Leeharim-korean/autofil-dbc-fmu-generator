@@ -1,0 +1,15 @@
+# Company proprietary DBC files (not included due to intellectual property)
+input/dbc/
+
+# Generated outputs (large binaries)
+output/
+archive/
+reference/
+
+# MATLAB artifacts
+*.asv
+*.mex*
+slprj/
+
+# MATLAB Drive tag
+.MATLABDriveTag

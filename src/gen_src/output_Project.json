@@ -1,0 +1,2808 @@
+{
+  "nodes": [
+    "TestClient",
+    "ECU4",
+    "ECU3",
+    "ECU1",
+    "ECU2"
+  ],
+  "messages": [
+    {
+      "id": 0,
+      "name": "ECU2_Msg_OE2",
+      "dlc": 8,
+      "txNode": "ECU2",
+      "signals": {
+        "name": "ECU2_Msg_OE2_Sig1",
+        "startBit": 7,
+        "startBitLSB": -63,
+        "bitLen": 64,
+        "byteOrder": "big",
+        "isSigned": false,
+        "factor": 1,
+        "offset": 0,
+        "min": 0,
+        "max": 0,
+        "unit": "",
+        "rxNodes": [
+          "ECU3"
+        ],
+        "mux": {
+          "role": "none",
+          "value": []
+        }
+      },
+      "GenMsgSendType": "NoMsgSendType",
+      "GenMsgCycleTime": 200,
+      "GenMsgDelayTime": 20
+    },
+    {
+      "id": 1,
+      "name": "ECU1_Msg_OE1",
+      "dlc": 8,
+      "txNode": "ECU1",
+      "signals": [
+        {
+          "name": "ECU1_Msg_OE1_Sig2",
+          "startBit": 12,
+          "startBitLSB": 12,
+          "bitLen": 8,
+          "byteOrder": "little",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "ECU2"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        },
+        {
+          "name": "ECU1_Msg_OE1_Sig1",
+          "startBit": 7,
+          "startBitLSB": -7,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "ECU2"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        }
+      ],
+      "GenMsgSendType": "NoMsgSendType",
+      "GenMsgCycleTime": 0,
+      "GenMsgDelayTime": 20
+    },
+    {
+      "id": 2,
+      "name": "ECU1_Msg_OE2",
+      "dlc": 8,
+      "txNode": "ECU1",
+      "signals": [
+        {
+          "name": "ECU1_Msg_OE2_Sig5",
+          "startBit": 35,
+          "startBitLSB": 33,
+          "bitLen": 4,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 15,
+          "unit": "",
+          "rxNodes": [
+            "Vector__XXX"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        },
+        {
+          "name": "ECU1_Msg_OE2_Sig4",
+          "startBit": 26,
+          "startBitLSB": 27,
+          "bitLen": 3,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 7,
+          "unit": "",
+          "rxNodes": [
+            "Vector__XXX"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        },
+        {
+          "name": "ECU1_Msg_OE2_Sig3",
+          "startBit": 17,
+          "startBitLSB": 21,
+          "bitLen": 2,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 3,
+          "unit": "",
+          "rxNodes": [
+            "Vector__XXX"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        },
+        {
+          "name": "ECU1_Msg_OE2_Sig2",
+          "startBit": 11,
+          "startBitLSB": 5,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "ECU2"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        },
+        {
+          "name": "ECU1_Msg_OE2_Sig1",
+          "startBit": 7,
+          "startBitLSB": -7,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "ECU2"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        }
+      ],
+      "GenMsgSendType": "NoMsgSendType",
+      "GenMsgCycleTime": 0,
+      "GenMsgDelayTime": 20
+    },
+    {
+      "id": 3,
+      "name": "ECU2_Msg_OE1",
+      "dlc": 8,
+      "txNode": "ECU2",
+      "signals": [
+        {
+          "name": "ECU2_Msg_OE1_Sig5",
+          "startBit": 55,
+          "startBitLSB": 33,
+          "bitLen": 16,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "Vector__XXX"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        },
+        {
+          "name": "ECU2_Msg_OE1_Sig4",
+          "startBit": 39,
+          "startBitLSB": 17,
+          "bitLen": 16,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "Vector__XXX"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        },
+        {
+          "name": "ECU2_Msg_OE1_Sig3",
+          "startBit": 23,
+          "startBitLSB": 1,
+          "bitLen": 16,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "Vector__XXX"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        },
+        {
+          "name": "ECU2_Msg_OE1_Sig2",
+          "startBit": 15,
+          "startBitLSB": 1,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "ECU1"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        },
+        {
+          "name": "ECU2_Msg_OE1_Sig1",
+          "startBit": 7,
+          "startBitLSB": -7,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "ECU1"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        }
+      ],
+      "GenMsgSendType": "NoMsgSendType",
+      "GenMsgCycleTime": 200,
+      "GenMsgDelayTime": 20
+    },
+    {
+      "id": 85,
+      "name": "ECU1_Msg_GW1",
+      "dlc": 8,
+      "txNode": "ECU1",
+      "signals": [
+        {
+          "name": "ECU1_Msg_GW1_Sig2",
+          "startBit": 15,
+          "startBitLSB": 1,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "Vector__XXX"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        },
+        {
+          "name": "ECU1_Msg_GW1_Sig1",
+          "startBit": 7,
+          "startBitLSB": -7,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "Vector__XXX"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        }
+      ],
+      "GenMsgSendType": "NoMsgSendType",
+      "GenMsgCycleTime": 200,
+      "GenMsgDelayTime": 20
+    },
+    {
+      "id": 256,
+      "name": "ECU1_Msg_POE3",
+      "dlc": 8,
+      "txNode": "ECU1",
+      "signals": [
+        {
+          "name": "ECU1_Msg_POE3_Sig2",
+          "startBit": 15,
+          "startBitLSB": 1,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "ECU2"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        },
+        {
+          "name": "ECU1_Msg_POE3_Sig1",
+          "startBit": 7,
+          "startBitLSB": -7,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 255,
+          "unit": "",
+          "rxNodes": [
+            "ECU2"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        }
+      ],
+      "GenMsgSendType": "Cyclic",
+      "GenMsgCycleTime": 200,
+      "GenMsgDelayTime": 20
+    },
+    {
+      "id": 257,
+      "name": "ECU1_Msg_POE1",
+      "dlc": 8,
+      "txNode": "ECU1",
+      "signals": [
+        {
+          "name": "ECU1_Msg_POE1_Sig2",
+          "startBit": 15,
+          "startBitLSB": 1,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "ECU2"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        },
+        {
+          "name": "ECU1_Msg_POE1_Sig1",
+          "startBit": 7,
+          "startBitLSB": -7,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "ECU2"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        }
+      ],
+      "GenMsgSendType": "Cyclic",
+      "GenMsgCycleTime": 200,
+      "GenMsgDelayTime": 20
+    },
+    {
+      "id": 258,
+      "name": "ECU1_Msg_POE2",
+      "dlc": 8,
+      "txNode": "ECU1",
+      "signals": [
+        {
+          "name": "ECU1_Msg_POE2_Sig2",
+          "startBit": 15,
+          "startBitLSB": 1,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "ECU2"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        },
+        {
+          "name": "ECU1_Msg_POE2_Sig1",
+          "startBit": 7,
+          "startBitLSB": -7,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "ECU2"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        }
+      ],
+      "GenMsgSendType": "Cyclic",
+      "GenMsgCycleTime": 200,
+      "GenMsgDelayTime": 20
+    },
+    {
+      "id": 259,
+      "name": "ECU2_Msg_POE1",
+      "dlc": 8,
+      "txNode": "ECU2",
+      "signals": [
+        {
+          "name": "ECU2_Msg_POE1_Sig1",
+          "startBit": 31,
+          "startBitLSB": 17,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "ECU1"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        },
+        {
+          "name": "ECU2_Msg_POE1_Sig2",
+          "startBit": 23,
+          "startBitLSB": 9,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "ECU1"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        }
+      ],
+      "GenMsgSendType": "Cyclic",
+      "GenMsgCycleTime": 500,
+      "GenMsgDelayTime": 20
+    },
+    {
+      "id": 512,
+      "name": "ECU1_Msg_IF1",
+      "dlc": 8,
+      "txNode": "ECU1",
+      "signals": [
+        {
+          "name": "ECU1_Msg_IF1_Sig2",
+          "startBit": 15,
+          "startBitLSB": 1,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "TestClient"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        },
+        {
+          "name": "ECU1_Msg_IF1_Sig1",
+          "startBit": 7,
+          "startBitLSB": -7,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "TestClient"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        }
+      ],
+      "GenMsgSendType": "NoMsgSendType",
+      "GenMsgCycleTime": 0,
+      "GenMsgDelayTime": 20
+    },
+    {
+      "id": 768,
+      "name": "ECU1_Msg_PIF1",
+      "dlc": 8,
+      "txNode": "ECU1",
+      "signals": [
+        {
+          "name": "ECU1_Msg_PIF1_Sig2",
+          "startBit": 15,
+          "startBitLSB": 1,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "TestClient"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        },
+        {
+          "name": "ECU1_Msg_PIF1_Sig1",
+          "startBit": 7,
+          "startBitLSB": -7,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "TestClient"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        }
+      ],
+      "GenMsgSendType": "Cyclic",
+      "GenMsgCycleTime": 500,
+      "GenMsgDelayTime": 20
+    },
+    {
+      "id": 769,
+      "name": "ECU2_Msg_PIF1",
+      "dlc": 8,
+      "txNode": "ECU2",
+      "signals": [
+        {
+          "name": "ECU2_Msg_PIF1_Sig2",
+          "startBit": 31,
+          "startBitLSB": 17,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "ECU1"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        },
+        {
+          "name": "ECU2_Msg_PIF1_Sig1",
+          "startBit": 23,
+          "startBitLSB": 9,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "ECU1"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        }
+      ],
+      "GenMsgSendType": "Cyclic",
+      "GenMsgCycleTime": 500,
+      "GenMsgDelayTime": 20
+    },
+    {
+      "id": 1025,
+      "name": "ECU1_Msg_NM",
+      "dlc": 8,
+      "txNode": "ECU1",
+      "signals": {
+        "name": "ECU1_Msg_NM_Sig1",
+        "startBit": 7,
+        "startBitLSB": -7,
+        "bitLen": 8,
+        "byteOrder": "big",
+        "isSigned": false,
+        "factor": 1,
+        "offset": 0,
+        "min": 0,
+        "max": 0,
+        "unit": "",
+        "rxNodes": [
+          "ECU2",
+          "ECU3",
+          "ECU4"
+        ],
+        "mux": {
+          "role": "none",
+          "value": []
+        }
+      },
+      "GenMsgSendType": "NoMsgSendType",
+      "GenMsgCycleTime": 0,
+      "GenMsgDelayTime": 0
+    },
+    {
+      "id": 1026,
+      "name": "ECU2_Msg_NM",
+      "dlc": 8,
+      "txNode": "ECU2",
+      "signals": {
+        "name": "ECU2_Msg_NM_Sig1",
+        "startBit": 7,
+        "startBitLSB": -7,
+        "bitLen": 8,
+        "byteOrder": "big",
+        "isSigned": false,
+        "factor": 1,
+        "offset": 0,
+        "min": 0,
+        "max": 0,
+        "unit": "",
+        "rxNodes": [
+          "ECU1",
+          "ECU3",
+          "ECU4"
+        ],
+        "mux": {
+          "role": "none",
+          "value": []
+        }
+      },
+      "GenMsgSendType": "NoMsgSendType",
+      "GenMsgCycleTime": 0,
+      "GenMsgDelayTime": 0
+    },
+    {
+      "id": 1027,
+      "name": "ECU3_Msg_NM",
+      "dlc": 8,
+      "txNode": "ECU3",
+      "signals": {
+        "name": "ECU3_Msg_NM_Sig1",
+        "startBit": 7,
+        "startBitLSB": -7,
+        "bitLen": 8,
+        "byteOrder": "big",
+        "isSigned": false,
+        "factor": 1,
+        "offset": 0,
+        "min": 0,
+        "max": 0,
+        "unit": "",
+        "rxNodes": [
+          "ECU1",
+          "ECU2",
+          "ECU4"
+        ],
+        "mux": {
+          "role": "none",
+          "value": []
+        }
+      },
+      "GenMsgSendType": "NoMsgSendType",
+      "GenMsgCycleTime": 0,
+      "GenMsgDelayTime": 0
+    },
+    {
+      "id": 1028,
+      "name": "ECU4_Msg_NM",
+      "dlc": 8,
+      "txNode": "ECU4",
+      "signals": {
+        "name": "ECU4_Msg_NM_Sig1",
+        "startBit": 7,
+        "startBitLSB": -7,
+        "bitLen": 8,
+        "byteOrder": "big",
+        "isSigned": false,
+        "factor": 1,
+        "offset": 0,
+        "min": 0,
+        "max": 0,
+        "unit": "",
+        "rxNodes": [
+          "ECU1",
+          "ECU2",
+          "ECU3"
+        ],
+        "mux": {
+          "role": "none",
+          "value": []
+        }
+      },
+      "GenMsgSendType": "NoMsgSendType",
+      "GenMsgCycleTime": 0,
+      "GenMsgDelayTime": 0
+    },
+    {
+      "id": 1281,
+      "name": "ECU1_Msg_P1",
+      "dlc": 8,
+      "txNode": "ECU1",
+      "signals": [
+        {
+          "name": "ECU1_Msg_P1_Sig2",
+          "startBit": 15,
+          "startBitLSB": 1,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "ECU2"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        },
+        {
+          "name": "ECU1_Msg_P1_Sig1",
+          "startBit": 7,
+          "startBitLSB": -7,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "ECU2"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        }
+      ],
+      "GenMsgSendType": "Cyclic",
+      "GenMsgCycleTime": 500,
+      "GenMsgDelayTime": 20
+    },
+    {
+      "id": 1282,
+      "name": "ECU1_Msg_P2",
+      "dlc": 8,
+      "txNode": "ECU1",
+      "signals": [
+        {
+          "name": "ECU1_Msg_P2_Sig2",
+          "startBit": 15,
+          "startBitLSB": 1,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "ECU2"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        },
+        {
+          "name": "ECU1_Msg_P2_Sig1",
+          "startBit": 7,
+          "startBitLSB": -7,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "ECU2"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        }
+      ],
+      "GenMsgSendType": "Cyclic",
+      "GenMsgCycleTime": 200,
+      "GenMsgDelayTime": 20
+    },
+    {
+      "id": 1283,
+      "name": "ECU2_Msg_P1",
+      "dlc": 2,
+      "txNode": "ECU2",
+      "signals": [
+        {
+          "name": "ECU2_Msg_P1_Sig2",
+          "startBit": 15,
+          "startBitLSB": 1,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "ECU1"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        },
+        {
+          "name": "ECU2_Msg_P1_Sig1",
+          "startBit": 7,
+          "startBitLSB": -7,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "ECU1"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        }
+      ],
+      "GenMsgSendType": "Cyclic",
+      "GenMsgCycleTime": 500,
+      "GenMsgDelayTime": 20
+    },
+    {
+      "id": 1537,
+      "name": "ECU1_Msg_P3",
+      "dlc": 8,
+      "txNode": "ECU1",
+      "signals": [
+        {
+          "name": "ECU1_Msg_P3_Sig2",
+          "startBit": 15,
+          "startBitLSB": 1,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "ECU2"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        },
+        {
+          "name": "ECU1_Msg_P3_Sig1",
+          "startBit": 7,
+          "startBitLSB": -7,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "ECU2"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        }
+      ],
+      "GenMsgSendType": "Cyclic",
+      "GenMsgCycleTime": 200,
+      "GenMsgDelayTime": 20
+    },
+    {
+      "id": 1538,
+      "name": "ECU1_Msg_P4",
+      "dlc": 8,
+      "txNode": "ECU1",
+      "signals": [
+        {
+          "name": "ECU1_Msg_P4_Sig2",
+          "startBit": 15,
+          "startBitLSB": 1,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "ECU2"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        },
+        {
+          "name": "ECU1_Msg_P4_Sig1",
+          "startBit": 7,
+          "startBitLSB": -7,
+          "bitLen": 8,
+          "byteOrder": "big",
+          "isSigned": false,
+          "factor": 1,
+          "offset": 0,
+          "min": 0,
+          "max": 0,
+          "unit": "",
+          "rxNodes": [
+            "ECU2"
+          ],
+          "mux": {
+            "role": "none",
+            "value": []
+          }
+        }
+      ],
+      "GenMsgSendType": "Cyclic",
+      "GenMsgCycleTime": 200,
+      "GenMsgDelayTime": 20
+    },
+    {
+      "id": 1793,
+      "name": "ECU1_Msg_TP1",
+      "dlc": 8,
+      "txNode": "ECU1",
+      "signals": {
+        "name": "ECU1_Msg_TP1_Sig1",
+        "startBit": 0,
+        "startBitLSB": 0,
+        "bitLen": 64,
+        "byteOrder": "little",
+        "isSigned": false,
+        "factor": 1,
+        "offset": 0,
+        "min": 0,
+        "max": 0,
+        "unit": "",
+        "rxNodes": [
+          "TestClient"
+        ],
+        "mux": {
+          "role": "none",
+          "value": []
+        }
+      },
+      "GenMsgSendType": "NoMsgSendType",
+      "GenMsgCycleTime": 0,
+      "GenMsgDelayTime": 0
+    },
+    {
+      "id": 1795,
+      "name": "GST_Msg_TP_Phys",
+      "dlc": 8,
+      "txNode": "TestClient",
+      "signals": {
+        "name": "GST_TP_Phys_Sig1",
+        "startBit": 7,
+        "startBitLSB": -63,
+        "bitLen": 64,
+        "byteOrder": "big",
+        "isSigned": false,
+        "factor": 1,
+        "offset": 0,
+        "min": 0,
+        "max": 0,
+        "unit": "",
+        "rxNodes": [
+          "ECU1"
+        ],
+        "mux": {
+          "role": "none",
+          "value": []
+        }
+      },
+      "GenMsgSendType": "NoMsgSendType",
+      "GenMsgCycleTime": 0,
+      "GenMsgDelayTime": 0
+    },
+    {
+      "id": 1796,
+      "name": "ECU1_Msg_TP2",
+      "dlc": 8,
+      "txNode": "ECU1",
+      "signals": {
+        "name": "ECU1_Msg_TP2_Sig1",
+        "startBit": 0,
+        "startBitLSB": 0,
+        "bitLen": 64,
+        "byteOrder": "little",
+        "isSigned": false,
+        "factor": 1,
+        "offset": 0,
+        "min": 0,
+        "max": 0,
+        "unit": "",
+        "rxNodes": [
+          "TestClient"
+        ],
+        "mux": {
+          "role": "none",
+          "value": []
+        }
+      },
+      "GenMsgSendType": "NoMsgSendType",
+      "GenMsgCycleTime": 0,
+      "GenMsgDelayTime": 0
+    },
+    {
+      "id": 1797,
+      "name": "ECU1_GST_Msg_TP",
+      "dlc": 8,
+      "txNode": "ECU1",
+      "signals": {
+        "name": "ECU1_GST_TP_Sig1",
+        "startBit": 7,
+        "startBitLSB": -63,
+        "bitLen": 64,
+        "byteOrder": "big",
+        "isSigned": false,
+        "factor": 1,
+        "offset": 0,
+        "min": 0,
+        "max": 0,
+        "unit": "",
+        "rxNodes": [
+          "TestClient"
+        ],
+        "mux": {
+          "role": "none",
+          "value": []
+        }
+      },
+      "GenMsgSendType": "NoMsgSendType",
+      "GenMsgCycleTime": 0,
+      "GenMsgDelayTime": 0
+    },
+    {
+      "id": 1798,
+      "name": "GST_Msg_TP1",
+      "dlc": 8,
+      "txNode": "TestClient",
+      "signals": {
+        "name": "GST_Msg_TP1_Sig1",
+        "startBit": 0,
+        "startBitLSB": 0,
+        "bitLen": 64,
+        "byteOrder": "little",
+        "isSigned": false,
+        "factor": 1,
+        "offset": 0,
+        "min": 0,
+        "max": 0,
+        "unit": "",
+        "rxNodes": [
+          "ECU1"
+        ],
+        "mux": {
+          "role": "none",
+          "value": []
+        }
+      },
+      "GenMsgSendType": "NoMsgSendType",
+      "GenMsgCycleTime": 0,
+      "GenMsgDelayTime": 0
+    },
+    {
+      "id": 1799,
+      "name": "GST_Msg_TP2",
+      "dlc": 8,
+      "txNode": "TestClient",
+      "signals": {
+        "name": "GST_Msg_TP2_Sig1",
+        "startBit": 0,
+        "startBitLSB": 0,
+        "bitLen": 64,
+        "byteOrder": "little",
+        "isSigned": false,
+        "factor": 1,
+        "offset": 0,
+        "min": 0,
+        "max": 0,
+        "unit": "",
+        "rxNodes": [
+          "ECU1"
+        ],
+        "mux": {
+          "role": "none",
+          "value": []
+        }
+      },
+      "GenMsgSendType": "NoMsgSendType",
+      "GenMsgCycleTime": 0,
+      "GenMsgDelayTime": 0
+    },
+    {
+      "id": 2015,
+      "name": "GST_Msg_TP_Func",
+      "dlc": 8,
+      "txNode": "TestClient",
+      "signals": {
+        "name": "GST_TP_Func_Sig1",
+        "startBit": 7,
+        "startBitLSB": -63,
+        "bitLen": 64,
+        "byteOrder": "big",
+        "isSigned": false,
+        "factor": 1,
+        "offset": 0,
+        "min": 0,
+        "max": 0,
+        "unit": "",
+        "rxNodes": [
+          "ECU1"
+        ],
+        "mux": {
+          "role": "none",
+          "value": []
+        }
+      },
+      "GenMsgSendType": "NoMsgSendType",
+      "GenMsgCycleTime": 0,
+      "GenMsgDelayTime": 0
+    }
+  ],
+  "attributes": {
+    "def": [
+      {
+        "scope": "NmNetworkRequestHoldingTime",
+        "name": "INT",
+        "type": "0 65535",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "NmNetworkRequest",
+        "name": "ENUM",
+        "type": "\"No\",\"Yes\"",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "GwSigLatencyTime",
+        "name": "INT",
+        "type": "0 65535",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "GwSigMissingSourceType",
+        "name": "ENUM",
+        "type": "\"Undef\",\"OldValue\",\"DefaultValue\",\"InitialValue\"",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "UndefinedValueRangeBegin",
+        "name": "INT",
+        "type": "0 0",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "SignalCategory",
+        "name": "HEX",
+        "type": "10 15",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "GenSigEnvVarType",
+        "name": "ENUM",
+        "type": "\"int\",\"float\",\"undef\"",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "GenSigEVName",
+        "name": "STRING",
+        "type": "",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "GenSigStartValue",
+        "name": "INT",
+        "type": "0 0",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "GenSigSendType",
+        "name": "ENUM",
+        "type": "\"Cyclic\",\"OnWrite\",\"OnWriteWithRepetition\",\"OnChange\",\"OnChangeWithRepetition\",\"IfActive\",\"IfActiveWithRepetition\",\"NoSigSendType\"",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "GenSigInactiveValue",
+        "name": "INT",
+        "type": "0 65535",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "GenMsgFastOnStart",
+        "name": "INT",
+        "type": "0 0",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "TpTxIndex",
+        "name": "INT",
+        "type": "0 255",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "NmMessage",
+        "name": "ENUM",
+        "type": "\"No\",\"Yes\"",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "GenMsgILSupport",
+        "name": "ENUM",
+        "type": "\"No\",\"Yes\"",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "GenMsgSendType",
+        "name": "ENUM",
+        "type": "\"Cyclic\",\"not_used\",\"not_used\",\"not_used\",\"not_used\",\"not_used\",\"not_used\",\"not_used\",\"NoMsgSendType\"",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "GenMsgNrOfRepetition",
+        "name": "INT",
+        "type": "0 3",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "GenMsgDelayTime",
+        "name": "INT",
+        "type": "0 20",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "GenMsgCycleTime",
+        "name": "INT",
+        "type": "0 2000",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "GenMsgCycleTimeFast",
+        "name": "INT",
+        "type": "0 500",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "GenMsgStartDelayTime",
+        "name": "INT",
+        "type": "0 2000",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "TpTxIdentifier",
+        "name": "HEX",
+        "type": "0 0",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "TpRxIdentifier",
+        "name": "HEX",
+        "type": "0 0",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "CANoeStartDelay",
+        "name": "INT",
+        "type": "0 0",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "CANoeDrift",
+        "name": "INT",
+        "type": "0 0",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "CANoeJitterMin",
+        "name": "INT",
+        "type": "0 0",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "CANoeJitterMax",
+        "name": "INT",
+        "type": "0 0",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "ECU",
+        "name": "STRING",
+        "type": "",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "NodeLayerModules",
+        "name": "STRING",
+        "type": "",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "GenNodSleepTime",
+        "name": "INT",
+        "type": "1375 1650",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "NmNode",
+        "name": "ENUM",
+        "type": "\"No\",\"Yes\"",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "NmStationAddress",
+        "name": "HEX",
+        "type": "0 255",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "NmCAN",
+        "name": "INT",
+        "type": "1 2",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "ILUsed",
+        "name": "ENUM",
+        "type": "\"No\",\"Yes\"",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "VersionNumberInternal",
+        "name": "INT",
+        "type": "0 9999",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "VersionNumber",
+        "name": "INT",
+        "type": "0 9999",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "VersionWeek",
+        "name": "INT",
+        "type": "1 53",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "VersionYear",
+        "name": "INT",
+        "type": "0 9999",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "VersionMonth",
+        "name": "INT",
+        "type": "1 12",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "VersionDay",
+        "name": "INT",
+        "type": "1 31",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "BusType",
+        "name": "STRING",
+        "type": "",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "GenNWMTalkNM",
+        "name": "STRING",
+        "type": "",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "GenNWMSleepTime",
+        "name": "INT",
+        "type": "1375 1650",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "GenNWMGotoMode_BusSleep",
+        "name": "STRING",
+        "type": "",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "GenNWMGotoMode_Awake",
+        "name": "STRING",
+        "type": "",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "GenNWMApCanWakeUp",
+        "name": "STRING",
+        "type": "",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "GenNWMApCanSleep",
+        "name": "STRING",
+        "type": "",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "GenNWMApCanOn",
+        "name": "STRING",
+        "type": "",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "GenNWMApCanOff",
+        "name": "STRING",
+        "type": "",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "GenNWMApCanNormal",
+        "name": "STRING",
+        "type": "",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "GenNWMApBusSleep",
+        "name": "STRING",
+        "type": "",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "GenEnvVarPrefix",
+        "name": "STRING",
+        "type": "",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "GenEnvVarEndingSnd",
+        "name": "STRING",
+        "type": "",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "GenEnvVarEndingDsp",
+        "name": "STRING",
+        "type": "",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "NmType",
+        "name": "STRING",
+        "type": "",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "NmBaseAddress",
+        "name": "HEX",
+        "type": "0 2047",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "NmMessageCount",
+        "name": "INT",
+        "type": "0 128",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "Manufacturer",
+        "name": "STRING",
+        "type": "",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "Baudrate",
+        "name": "INT",
+        "type": "50000 500000",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "SamplePointMin",
+        "name": "INT",
+        "type": "55 85",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "SamplePointMax",
+        "name": "INT",
+        "type": "50 85",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "SyncJumpWidthMin",
+        "name": "INT",
+        "type": "1 4",
+        "enum": [],
+        "min": [],
+        "max": []
+      },
+      {
+        "scope": "SyncJumpWidthMax",
+        "name": "INT",
+        "type": "1 8",
+        "enum": [],
+        "min": [],
+        "max": []
+      }
+    ],
+    "defaults": [
+      {
+        "name": "NmNetworkRequestHoldingTime",
+        "value": 0
+      },
+      {
+        "name": "NmNetworkRequest",
+        "value": "No"
+      },
+      {
+        "name": "GwSigLatencyTime",
+        "value": 40
+      },
+      {
+        "name": "GwSigMissingSourceType",
+        "value": "Undef"
+      },
+      {
+        "name": "UndefinedValueRangeBegin",
+        "value": 0
+      },
+      {
+        "name": "SignalCategory",
+        "value": 12
+      },
+      {
+        "name": "GenSigEnvVarType",
+        "value": "undef"
+      },
+      {
+        "name": "GenSigEVName",
+        "value": ""
+      },
+      {
+        "name": "GenSigStartValue",
+        "value": 0
+      },
+      {
+        "name": "GenSigSendType",
+        "value": "NoSigSendType"
+      },
+      {
+        "name": "GenSigInactiveValue",
+        "value": 0
+      },
+      {
+        "name": "GenMsgFastOnStart",
+        "value": 0
+      },
+      {
+        "name": "TpTxIndex",
+        "value": 0
+      },
+      {
+        "name": "NmMessage",
+        "value": "No"
+      },
+      {
+        "name": "GenMsgILSupport",
+        "value": "Yes"
+      },
+      {
+        "name": "GenMsgSendType",
+        "value": "NoMsgSendType"
+      },
+      {
+        "name": "GenMsgNrOfRepetition",
+        "value": 3
+      },
+      {
+        "name": "GenMsgDelayTime",
+        "value": 20
+      },
+      {
+        "name": "GenMsgCycleTime",
+        "value": 200
+      },
+      {
+        "name": "GenMsgCycleTimeFast",
+        "value": 40
+      },
+      {
+        "name": "GenMsgStartDelayTime",
+        "value": 0
+      },
+      {
+        "name": "TpTxIdentifier",
+        "value": 0
+      },
+      {
+        "name": "TpRxIdentifier",
+        "value": 0
+      },
+      {
+        "name": "CANoeStartDelay",
+        "value": 0
+      },
+      {
+        "name": "CANoeDrift",
+        "value": 0
+      },
+      {
+        "name": "CANoeJitterMin",
+        "value": 0
+      },
+      {
+        "name": "CANoeJitterMax",
+        "value": 0
+      },
+      {
+        "name": "ECU",
+        "value": ""
+      },
+      {
+        "name": "NodeLayerModules",
+        "value": "oseknm01.dll"
+      },
+      {
+        "name": "GenNodSleepTime",
+        "value": 1500
+      },
+      {
+        "name": "NmNode",
+        "value": "Yes"
+      },
+      {
+        "name": "NmStationAddress",
+        "value": 0
+      },
+      {
+        "name": "NmCAN",
+        "value": 1
+      },
+      {
+        "name": "ILUsed",
+        "value": "Yes"
+      },
+      {
+        "name": "VersionNumberInternal",
+        "value": 0
+      },
+      {
+        "name": "VersionNumber",
+        "value": 0
+      },
+      {
+        "name": "VersionWeek",
+        "value": 1
+      },
+      {
+        "name": "VersionYear",
+        "value": 0
+      },
+      {
+        "name": "VersionMonth",
+        "value": 1
+      },
+      {
+        "name": "VersionDay",
+        "value": 1
+      },
+      {
+        "name": "BusType",
+        "value": "CAN"
+      },
+      {
+        "name": "GenNWMTalkNM",
+        "value": "TalkNM()"
+      },
+      {
+        "name": "GenNWMSleepTime",
+        "value": 1500
+      },
+      {
+        "name": "GenNWMGotoMode_BusSleep",
+        "value": "GotoMode_BusSleep()"
+      },
+      {
+        "name": "GenNWMGotoMode_Awake",
+        "value": "GotoMode_Awake()"
+      },
+      {
+        "name": "GenNWMApCanWakeUp",
+        "value": "ApplCanWakeUp()"
+      },
+      {
+        "name": "GenNWMApCanSleep",
+        "value": "ApplNmCanSleep()"
+      },
+      {
+        "name": "GenNWMApCanOn",
+        "value": "ApplCanOnline()"
+      },
+      {
+        "name": "GenNWMApCanOff",
+        "value": "ApplCanOffline()"
+      },
+      {
+        "name": "GenNWMApCanNormal",
+        "value": "ApplNmCanNormal()"
+      },
+      {
+        "name": "GenNWMApBusSleep",
+        "value": "ApplNmCanBusSleep()"
+      },
+      {
+        "name": "GenEnvVarPrefix",
+        "value": "Env"
+      },
+      {
+        "name": "GenEnvVarEndingSnd",
+        "value": "_"
+      },
+      {
+        "name": "GenEnvVarEndingDsp",
+        "value": "Dsp_"
+      },
+      {
+        "name": "NmType",
+        "value": "Vector"
+      },
+      {
+        "name": "NmBaseAddress",
+        "value": 1024
+      },
+      {
+        "name": "NmMessageCount",
+        "value": 128
+      },
+      {
+        "name": "Manufacturer",
+        "value": "HMC"
+      },
+      {
+        "name": "Baudrate",
+        "value": 100000
+      },
+      {
+        "name": "SamplePointMin",
+        "value": 75
+      },
+      {
+        "name": "SamplePointMax",
+        "value": 82
+      },
+      {
+        "name": "SyncJumpWidthMin",
+        "value": 2
+      },
+      {
+        "name": "SyncJumpWidthMax",
+        "value": 3
+      }
+    ],
+    "valuesBU": [
+      {
+        "node": "ECU4",
+        "name": "NmStationAddress",
+        "value": 4
+      },
+      {
+        "node": "ECU3",
+        "name": "NmStationAddress",
+        "value": 3
+      },
+      {
+        "node": "ECU1",
+        "name": "NmStationAddress",
+        "value": 1
+      },
+      {
+        "node": "ECU2",
+        "name": "NmStationAddress",
+        "value": 2
+      }
+    ],
+    "valuesBO": [
+      {
+        "msgID": 1799,
+        "name": "GenMsgILSupport",
+        "value": 0
+      },
+      {
+        "msgID": 1799,
+        "name": "GenMsgNrOfRepetition",
+        "value": 0
+      },
+      {
+        "msgID": 1799,
+        "name": "GenMsgDelayTime",
+        "value": 0
+      },
+      {
+        "msgID": 1799,
+        "name": "GenMsgCycleTime",
+        "value": 0
+      },
+      {
+        "msgID": 1799,
+        "name": "GenMsgCycleTimeFast",
+        "value": 0
+      },
+      {
+        "msgID": 1798,
+        "name": "GenMsgILSupport",
+        "value": 0
+      },
+      {
+        "msgID": 1798,
+        "name": "GenMsgNrOfRepetition",
+        "value": 0
+      },
+      {
+        "msgID": 1798,
+        "name": "GenMsgDelayTime",
+        "value": 0
+      },
+      {
+        "msgID": 1798,
+        "name": "GenMsgCycleTime",
+        "value": 0
+      },
+      {
+        "msgID": 1798,
+        "name": "GenMsgCycleTimeFast",
+        "value": 0
+      },
+      {
+        "msgID": 1797,
+        "name": "GenMsgCycleTimeFast",
+        "value": 0
+      },
+      {
+        "msgID": 1797,
+        "name": "GenMsgCycleTime",
+        "value": 0
+      },
+      {
+        "msgID": 1797,
+        "name": "GenMsgDelayTime",
+        "value": 0
+      },
+      {
+        "msgID": 1797,
+        "name": "GenMsgNrOfRepetition",
+        "value": 0
+      },
+      {
+        "msgID": 1797,
+        "name": "GenMsgILSupport",
+        "value": 0
+      },
+      {
+        "msgID": 1795,
+        "name": "GenMsgILSupport",
+        "value": 0
+      },
+      {
+        "msgID": 1795,
+        "name": "GenMsgNrOfRepetition",
+        "value": 0
+      },
+      {
+        "msgID": 1795,
+        "name": "GenMsgDelayTime",
+        "value": 0
+      },
+      {
+        "msgID": 1795,
+        "name": "GenMsgCycleTime",
+        "value": 0
+      },
+      {
+        "msgID": 1795,
+        "name": "GenMsgCycleTimeFast",
+        "value": 0
+      },
+      {
+        "msgID": 1796,
+        "name": "GenMsgILSupport",
+        "value": 0
+      },
+      {
+        "msgID": 1796,
+        "name": "GenMsgNrOfRepetition",
+        "value": 0
+      },
+      {
+        "msgID": 1796,
+        "name": "GenMsgDelayTime",
+        "value": 0
+      },
+      {
+        "msgID": 1796,
+        "name": "GenMsgCycleTime",
+        "value": 0
+      },
+      {
+        "msgID": 1796,
+        "name": "GenMsgCycleTimeFast",
+        "value": 0
+      },
+      {
+        "msgID": 769,
+        "name": "GenMsgCycleTimeFast",
+        "value": 200
+      },
+      {
+        "msgID": 769,
+        "name": "GenMsgCycleTime",
+        "value": 500
+      },
+      {
+        "msgID": 769,
+        "name": "GenMsgSendType",
+        "value": 0
+      },
+      {
+        "msgID": 259,
+        "name": "GenMsgCycleTime",
+        "value": 500
+      },
+      {
+        "msgID": 259,
+        "name": "GenMsgSendType",
+        "value": 0
+      },
+      {
+        "msgID": 512,
+        "name": "GenMsgCycleTimeFast",
+        "value": 200
+      },
+      {
+        "msgID": 512,
+        "name": "GenMsgCycleTime",
+        "value": 0
+      },
+      {
+        "msgID": 1283,
+        "name": "GenMsgCycleTime",
+        "value": 500
+      },
+      {
+        "msgID": 1283,
+        "name": "GenMsgSendType",
+        "value": 0
+      },
+      {
+        "msgID": 1283,
+        "name": "GenMsgNrOfRepetition",
+        "value": 0
+      },
+      {
+        "msgID": 1283,
+        "name": "GenMsgCycleTimeFast",
+        "value": 0
+      },
+      {
+        "msgID": 256,
+        "name": "GenMsgSendType",
+        "value": 0
+      },
+      {
+        "msgID": 2015,
+        "name": "GenMsgCycleTimeFast",
+        "value": 0
+      },
+      {
+        "msgID": 2015,
+        "name": "GenMsgCycleTime",
+        "value": 0
+      },
+      {
+        "msgID": 2015,
+        "name": "GenMsgDelayTime",
+        "value": 0
+      },
+      {
+        "msgID": 2015,
+        "name": "GenMsgNrOfRepetition",
+        "value": 0
+      },
+      {
+        "msgID": 2015,
+        "name": "GenMsgILSupport",
+        "value": 0
+      },
+      {
+        "msgID": 1793,
+        "name": "GenMsgCycleTimeFast",
+        "value": 0
+      },
+      {
+        "msgID": 1793,
+        "name": "GenMsgCycleTime",
+        "value": 0
+      },
+      {
+        "msgID": 1793,
+        "name": "GenMsgDelayTime",
+        "value": 0
+      },
+      {
+        "msgID": 1793,
+        "name": "GenMsgNrOfRepetition",
+        "value": 0
+      },
+      {
+        "msgID": 1793,
+        "name": "GenMsgILSupport",
+        "value": 0
+      },
+      {
+        "msgID": 1538,
+        "name": "GenMsgCycleTimeFast",
+        "value": 0
+      },
+      {
+        "msgID": 1538,
+        "name": "GenMsgNrOfRepetition",
+        "value": 0
+      },
+      {
+        "msgID": 1538,
+        "name": "GenMsgSendType",
+        "value": 0
+      },
+      {
+        "msgID": 1537,
+        "name": "GenMsgCycleTimeFast",
+        "value": 0
+      },
+      {
+        "msgID": 1537,
+        "name": "GenMsgNrOfRepetition",
+        "value": 0
+      },
+      {
+        "msgID": 1537,
+        "name": "GenMsgSendType",
+        "value": 0
+      },
+      {
+        "msgID": 768,
+        "name": "GenMsgSendType",
+        "value": 0
+      },
+      {
+        "msgID": 768,
+        "name": "GenMsgCycleTimeFast",
+        "value": 200
+      },
+      {
+        "msgID": 768,
+        "name": "GenMsgCycleTime",
+        "value": 500
+      },
+      {
+        "msgID": 1282,
+        "name": "GenMsgCycleTimeFast",
+        "value": 0
+      },
+      {
+        "msgID": 1282,
+        "name": "GenMsgNrOfRepetition",
+        "value": 0
+      },
+      {
+        "msgID": 1282,
+        "name": "GenMsgSendType",
+        "value": 0
+      },
+      {
+        "msgID": 1281,
+        "name": "GenMsgCycleTime",
+        "value": 500
+      },
+      {
+        "msgID": 1281,
+        "name": "GenMsgNrOfRepetition",
+        "value": 0
+      },
+      {
+        "msgID": 1281,
+        "name": "GenMsgCycleTimeFast",
+        "value": 0
+      },
+      {
+        "msgID": 1281,
+        "name": "GenMsgSendType",
+        "value": 0
+      },
+      {
+        "msgID": 1028,
+        "name": "GenMsgCycleTimeFast",
+        "value": 0
+      },
+      {
+        "msgID": 1028,
+        "name": "GenMsgCycleTime",
+        "value": 0
+      },
+      {
+        "msgID": 1028,
+        "name": "GenMsgDelayTime",
+        "value": 0
+      },
+      {
+        "msgID": 1028,
+        "name": "GenMsgNrOfRepetition",
+        "value": 0
+      },
+      {
+        "msgID": 1028,
+        "name": "GenMsgILSupport",
+        "value": 0
+      },
+      {
+        "msgID": 1028,
+        "name": "NmMessage",
+        "value": 1
+      },
+      {
+        "msgID": 1027,
+        "name": "GenMsgCycleTimeFast",
+        "value": 0
+      },
+      {
+        "msgID": 1027,
+        "name": "GenMsgCycleTime",
+        "value": 0
+      },
+      {
+        "msgID": 1027,
+        "name": "GenMsgDelayTime",
+        "value": 0
+      },
+      {
+        "msgID": 1027,
+        "name": "GenMsgNrOfRepetition",
+        "value": 0
+      },
+      {
+        "msgID": 1027,
+        "name": "GenMsgILSupport",
+        "value": 0
+      },
+      {
+        "msgID": 1027,
+        "name": "NmMessage",
+        "value": 1
+      },
+      {
+        "msgID": 1026,
+        "name": "GenMsgCycleTimeFast",
+        "value": 0
+      },
+      {
+        "msgID": 1026,
+        "name": "GenMsgCycleTime",
+        "value": 0
+      },
+      {
+        "msgID": 1026,
+        "name": "GenMsgDelayTime",
+        "value": 0
+      },
+      {
+        "msgID": 1026,
+        "name": "GenMsgNrOfRepetition",
+        "value": 0
+      },
+      {
+        "msgID": 1026,
+        "name": "GenMsgILSupport",
+        "value": 0
+      },
+      {
+        "msgID": 1026,
+        "name": "NmMessage",
+        "value": 1
+      },
+      {
+        "msgID": 1025,
+        "name": "GenMsgCycleTimeFast",
+        "value": 0
+      },
+      {
+        "msgID": 1025,
+        "name": "GenMsgCycleTime",
+        "value": 0
+      },
+      {
+        "msgID": 1025,
+        "name": "GenMsgDelayTime",
+        "value": 0
+      },
+      {
+        "msgID": 1025,
+        "name": "GenMsgNrOfRepetition",
+        "value": 0
+      },
+      {
+        "msgID": 1025,
+        "name": "GenMsgILSupport",
+        "value": 0
+      },
+      {
+        "msgID": 1025,
+        "name": "NmMessage",
+        "value": 1
+      },
+      {
+        "msgID": 258,
+        "name": "GenMsgSendType",
+        "value": 0
+      },
+      {
+        "msgID": 257,
+        "name": "GenMsgSendType",
+        "value": 0
+      },
+      {
+        "msgID": 2,
+        "name": "GenMsgCycleTime",
+        "value": 0
+      },
+      {
+        "msgID": 2,
+        "name": "GenMsgCycleTimeFast",
+        "value": 40
+      },
+      {
+        "msgID": 1,
+        "name": "GenMsgCycleTime",
+        "value": 0
+      },
+      {
+        "msgID": 1,
+        "name": "GenMsgCycleTimeFast",
+        "value": 40
+      }
+    ],
+    "valuesSG": [
+      {
+        "msgID": 1799,
+        "sigName": "GST_Msg_TP2_Sig1",
+        "name": "GenSigSendType",
+        "value": 1
+      },
+      {
+        "msgID": 1798,
+        "sigName": "GST_Msg_TP1_Sig1",
+        "name": "GenSigSendType",
+        "value": 1
+      },
+      {
+        "msgID": 1797,
+        "sigName": "ECU1_GST_TP_Sig1",
+        "name": "GenSigSendType",
+        "value": 1
+      },
+      {
+        "msgID": 85,
+        "sigName": "ECU1_Msg_GW1_Sig2",
+        "name": "GenSigSendType",
+        "value": 2
+      },
+      {
+        "msgID": 85,
+        "sigName": "ECU1_Msg_GW1_Sig1",
+        "name": "GenSigSendType",
+        "value": 2
+      },
+      {
+        "msgID": 1795,
+        "sigName": "GST_TP_Phys_Sig1",
+        "name": "GenSigSendType",
+        "value": 1
+      },
+      {
+        "msgID": 1796,
+        "sigName": "ECU1_Msg_TP2_Sig1",
+        "name": "GenSigSendType",
+        "value": 1
+      },
+      {
+        "msgID": 769,
+        "sigName": "ECU2_Msg_PIF1_Sig2",
+        "name": "GenSigInactiveValue",
+        "value": 10
+      },
+      {
+        "msgID": 769,
+        "sigName": "ECU2_Msg_PIF1_Sig2",
+        "name": "GenSigSendType",
+        "value": 6
+      },
+      {
+        "msgID": 769,
+        "sigName": "ECU2_Msg_PIF1_Sig1",
+        "name": "GenSigInactiveValue",
+        "value": 20
+      },
+      {
+        "msgID": 769,
+        "sigName": "ECU2_Msg_PIF1_Sig1",
+        "name": "GenSigSendType",
+        "value": 6
+      },
+      {
+        "msgID": 259,
+        "sigName": "ECU2_Msg_POE1_Sig1",
+        "name": "GenSigSendType",
+        "value": 2
+      },
+      {
+        "msgID": 259,
+        "sigName": "ECU2_Msg_POE1_Sig2",
+        "name": "GenSigSendType",
+        "value": 4
+      },
+      {
+        "msgID": 512,
+        "sigName": "ECU1_Msg_IF1_Sig2",
+        "name": "GenSigInactiveValue",
+        "value": 10
+      },
+      {
+        "msgID": 512,
+        "sigName": "ECU1_Msg_IF1_Sig2",
+        "name": "GenSigSendType",
+        "value": 6
+      },
+      {
+        "msgID": 512,
+        "sigName": "ECU1_Msg_IF1_Sig1",
+        "name": "GenSigInactiveValue",
+        "value": 20
+      },
+      {
+        "msgID": 512,
+        "sigName": "ECU1_Msg_IF1_Sig1",
+        "name": "GenSigSendType",
+        "value": 6
+      },
+      {
+        "msgID": 0,
+        "sigName": "ECU2_Msg_OE2_Sig1",
+        "name": "GenSigSendType",
+        "value": 1
+      },
+      {
+        "msgID": 3,
+        "sigName": "ECU2_Msg_OE1_Sig5",
+        "name": "GenSigSendType",
+        "value": 1
+      },
+      {
+        "msgID": 3,
+        "sigName": "ECU2_Msg_OE1_Sig4",
+        "name": "GenSigSendType",
+        "value": 1
+      },
+      {
+        "msgID": 3,
+        "sigName": "ECU2_Msg_OE1_Sig3",
+        "name": "GenSigSendType",
+        "value": 1
+      },
+      {
+        "msgID": 3,
+        "sigName": "ECU2_Msg_OE1_Sig2",
+        "name": "GenSigSendType",
+        "value": 1
+      },
+      {
+        "msgID": 3,
+        "sigName": "ECU2_Msg_OE1_Sig1",
+        "name": "GenSigSendType",
+        "value": 1
+      },
+      {
+        "msgID": 256,
+        "sigName": "ECU1_Msg_POE3_Sig2",
+        "name": "GenSigSendType",
+        "value": 3
+      },
+      {
+        "msgID": 256,
+        "sigName": "ECU1_Msg_POE3_Sig1",
+        "name": "GenSigSendType",
+        "value": 1
+      },
+      {
+        "msgID": 2015,
+        "sigName": "GST_TP_Func_Sig1",
+        "name": "GenSigSendType",
+        "value": 1
+      },
+      {
+        "msgID": 1793,
+        "sigName": "ECU1_Msg_TP1_Sig1",
+        "name": "GenSigSendType",
+        "value": 1
+      },
+      {
+        "msgID": 768,
+        "sigName": "ECU1_Msg_PIF1_Sig2",
+        "name": "GenSigInactiveValue",
+        "value": 10
+      },
+      {
+        "msgID": 768,
+        "sigName": "ECU1_Msg_PIF1_Sig2",
+        "name": "GenSigSendType",
+        "value": 6
+      },
+      {
+        "msgID": 768,
+        "sigName": "ECU1_Msg_PIF1_Sig1",
+        "name": "GenSigInactiveValue",
+        "value": 20
+      },
+      {
+        "msgID": 768,
+        "sigName": "ECU1_Msg_PIF1_Sig1",
+        "name": "GenSigSendType",
+        "value": 6
+      },
+      {
+        "msgID": 258,
+        "sigName": "ECU1_Msg_POE2_Sig2",
+        "name": "GenSigSendType",
+        "value": 4
+      },
+      {
+        "msgID": 258,
+        "sigName": "ECU1_Msg_POE2_Sig1",
+        "name": "GenSigSendType",
+        "value": 2
+      },
+      {
+        "msgID": 257,
+        "sigName": "ECU1_Msg_POE1_Sig2",
+        "name": "GenSigSendType",
+        "value": 3
+      },
+      {
+        "msgID": 257,
+        "sigName": "ECU1_Msg_POE1_Sig1",
+        "name": "GenSigSendType",
+        "value": 1
+      },
+      {
+        "msgID": 2,
+        "sigName": "ECU1_Msg_OE2_Sig5",
+        "name": "GenSigSendType",
+        "value": 4
+      },
+      {
+        "msgID": 2,
+        "sigName": "ECU1_Msg_OE2_Sig4",
+        "name": "GenSigSendType",
+        "value": 4
+      },
+      {
+        "msgID": 2,
+        "sigName": "ECU1_Msg_OE2_Sig3",
+        "name": "GenSigSendType",
+        "value": 4
+      },
+      {
+        "msgID": 2,
+        "sigName": "ECU1_Msg_OE2_Sig2",
+        "name": "GenSigSendType",
+        "value": 4
+      },
+      {
+        "msgID": 2,
+        "sigName": "ECU1_Msg_OE2_Sig1",
+        "name": "GenSigSendType",
+        "value": 2
+      },
+      {
+        "msgID": 1,
+        "sigName": "ECU1_Msg_OE1_Sig2",
+        "name": "GenSigSendType",
+        "value": 3
+      },
+      {
+        "msgID": 1,
+        "sigName": "ECU1_Msg_OE1_Sig1",
+        "name": "GenSigSendType",
+        "value": 1
+      }
+    ]
+  }
+}
